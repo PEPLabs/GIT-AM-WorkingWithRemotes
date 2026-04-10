@@ -1,0 +1,8 @@
+#My Favorite Quote
+
+"We are all a little weird and life's a little weird, and when we find someone whose weirdness is compatible with
+ ours, we join up with them and fall in mutual weirdness and call it love."
+-Dr.Seuss
+
+**Why I Like It:**
+I like this quote because it gives love another meaning 
