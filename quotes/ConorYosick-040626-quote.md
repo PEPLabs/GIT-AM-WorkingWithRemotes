@@ -1,0 +1,1 @@
+# My Favorite Quote > "Despite everything, it's still you." > — Toby Fox **Why I Like It:** This quote reminds me to stay true to myself even in the face of adversity.
