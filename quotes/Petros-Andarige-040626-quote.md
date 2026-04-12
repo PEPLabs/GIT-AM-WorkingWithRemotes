@@ -1,0 +1,1 @@
+# My Favorite Quote > "Start where you are. Use what you have. Do what you can." > — Arthur Ashe **Why I Like It:** This quote reminds me that there is always something you can do with what you do have, so you shouldn't focus on what you can't do.
